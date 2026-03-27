@@ -1,0 +1,14 @@
+{
+    "current_points": 1100,
+    "total_points": 1100,
+    "inventory": [
+        "ship_01",
+        "skin_01"
+    ],
+    "equipped_ship": "ship_01",
+    "equipped_skin": "skin_01",
+    "level": 1,
+    "last_login": "2026-03-27T12:09:33.099278",
+    "login_streak": 1,
+    "daily_bonus_collected": true
+}
